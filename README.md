@@ -4,3 +4,5 @@ Access the selected value via `.selected`
 
 By default, the starting selection index is `0`, and the `.selected` offset is 0.
 Indexes start at 0.
+
+A menu object is reusable, but you must explicitly reset it with `.reset()`
