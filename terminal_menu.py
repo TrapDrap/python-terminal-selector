@@ -18,7 +18,6 @@ else:  # linux & macos
     DOWN_KEY = "B"  # type: ignore
     ENTER_KEY = ("", "\r", "\n")  # type: ignore
 
-    # unix code is untested, proof of concept
     from sys import stdin
     from termios import TCSADRAIN, tcgetattr, tcsetattr  # type: ignore
     from tty import setcbreak  # type: ignore
